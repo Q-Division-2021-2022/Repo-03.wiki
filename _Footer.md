@@ -1,0 +1,3 @@
+|Concept|Component|Link|Team names|
+|-------|---------|----|----------|
+|Rangolibot|      |https://mrinalsproject.wordpress.com/2020/07/31/the-rang-bot|SUNIL 1703|
